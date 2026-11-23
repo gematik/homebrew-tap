@@ -11,24 +11,24 @@ class Ti < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/gematik/zero-lab/releases/download/rust/ti-cli/v0.6.2/ti-0.6.2-aarch64-apple-darwin"
-      sha256 "0ed11359177f75d3104615c49cd15790e623fefcf96fa1631a2e68ae5bfd2699"
+      url "https://github.com/gematik/zero-lab/releases/download/rust/ti-cli/v0.6.3/ti-0.6.3-aarch64-apple-darwin"
+      sha256 "c2bfac712cda7d167292f39b239211e05c327db14654f438aad334d058baeb64"
     end
     on_intel do
-      url "https://github.com/gematik/zero-lab/releases/download/rust/ti-cli/v0.6.2/ti-0.6.2-aarch64-apple-darwin"
-      sha256 "0ed11359177f75d3104615c49cd15790e623fefcf96fa1631a2e68ae5bfd2699"
+      url "https://github.com/gematik/zero-lab/releases/download/rust/ti-cli/v0.6.3/ti-0.6.3-aarch64-apple-darwin"
+      sha256 "c2bfac712cda7d167292f39b239211e05c327db14654f438aad334d058baeb64"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/gematik/zero-lab/releases/download/rust/ti-cli/v0.6.2/ti-0.6.2-x86_64-unknown-linux-musl"
-      sha256 "71ddb20c20afc4075747f9e29c9fdd8e0378c77467de169b22da955a31c56702"
+      url "https://github.com/gematik/zero-lab/releases/download/rust/ti-cli/v0.6.3/ti-0.6.3-x86_64-unknown-linux-musl"
+      sha256 "bafc08cb6b8567017c3d6d5305222ad9b9fb79fcff23402e2af14d89d4e7ae9c"
     end
     on_arm do
-      url "https://github.com/gematik/zero-lab/releases/download/rust/ti-cli/v0.6.2/ti-0.6.2-x86_64-unknown-linux-musl"
-      sha256 "71ddb20c20afc4075747f9e29c9fdd8e0378c77467de169b22da955a31c56702"
+      url "https://github.com/gematik/zero-lab/releases/download/rust/ti-cli/v0.6.3/ti-0.6.3-x86_64-unknown-linux-musl"
+      sha256 "bafc08cb6b8567017c3d6d5305222ad9b9fb79fcff23402e2af14d89d4e7ae9c"
     end
   end
 
