@@ -11,24 +11,24 @@ class Kartos < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/gematik/homebrew-tap/releases/download/kartos-v0.9.2/kartos-0.9.2-aarch64-apple-darwin"
-      sha256 "3875a4be67105aaa57f41a90072cfba8a7c3077dceb052500f0a7767a69c14ee"
+      url "https://github.com/gematik/homebrew-tap/releases/download/kartos-v0.9.3/kartos-0.9.3-aarch64-apple-darwin"
+      sha256 "4c7974e00db836d1c0447f1cf190876c65db196762a1a300fcd15464d04fd1dc"
     end
     on_intel do
-      url "https://github.com/gematik/homebrew-tap/releases/download/kartos-v0.9.2/kartos-0.9.2-aarch64-apple-darwin"
-      sha256 "3875a4be67105aaa57f41a90072cfba8a7c3077dceb052500f0a7767a69c14ee"
+      url "https://github.com/gematik/homebrew-tap/releases/download/kartos-v0.9.3/kartos-0.9.3-aarch64-apple-darwin"
+      sha256 "4c7974e00db836d1c0447f1cf190876c65db196762a1a300fcd15464d04fd1dc"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/gematik/homebrew-tap/releases/download/kartos-v0.9.2/kartos-0.9.2-x86_64-unknown-linux-gnu"
-      sha256 "26c865e64e879722716761f92b8a5e3b16362f2a319e429e06f1d946a7dbe889"
+      url "https://github.com/gematik/homebrew-tap/releases/download/kartos-v0.9.3/kartos-0.9.3-x86_64-unknown-linux-gnu"
+      sha256 "7c28547766e1b9cdfd43e232db6c1b88116bde00ab0012dedb7b8fdf4ff42d1e"
     end
     on_arm do
-      url "https://github.com/gematik/homebrew-tap/releases/download/kartos-v0.9.2/kartos-0.9.2-x86_64-unknown-linux-gnu"
-      sha256 "26c865e64e879722716761f92b8a5e3b16362f2a319e429e06f1d946a7dbe889"
+      url "https://github.com/gematik/homebrew-tap/releases/download/kartos-v0.9.3/kartos-0.9.3-x86_64-unknown-linux-gnu"
+      sha256 "7c28547766e1b9cdfd43e232db6c1b88116bde00ab0012dedb7b8fdf4ff42d1e"
     end
   end
 
