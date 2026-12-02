@@ -11,24 +11,24 @@ class Ehca < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/gematik/homebrew-tap/releases/download/ehca-v0.4.1/ehca-0.4.1-aarch64-apple-darwin"
-      sha256 "9dfce565d15ebc8285b027e90969bbae5adeea5d1f73f25dfc1f8585fa4b2c79"
+      url "https://github.com/gematik/homebrew-tap/releases/download/ehca-v0.5.0/ehca-0.5.0-aarch64-apple-darwin"
+      sha256 "7e7ff4196a0ab0f64453c9332ba6ad6ce139c4f4b8aae34ad076fb7526b8d57d"
     end
     on_intel do
-      url "https://github.com/gematik/homebrew-tap/releases/download/ehca-v0.4.1/ehca-0.4.1-aarch64-apple-darwin"
-      sha256 "9dfce565d15ebc8285b027e90969bbae5adeea5d1f73f25dfc1f8585fa4b2c79"
+      url "https://github.com/gematik/homebrew-tap/releases/download/ehca-v0.5.0/ehca-0.5.0-aarch64-apple-darwin"
+      sha256 "7e7ff4196a0ab0f64453c9332ba6ad6ce139c4f4b8aae34ad076fb7526b8d57d"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/gematik/homebrew-tap/releases/download/ehca-v0.4.1/ehca-0.4.1-x86_64-unknown-linux-gnu"
-      sha256 "2561633314b299c3a5b1641747af8ab6a5bd161c9cb648b9ad9de2ce5ed03508"
+      url "https://github.com/gematik/homebrew-tap/releases/download/ehca-v0.5.0/ehca-0.5.0-x86_64-unknown-linux-gnu"
+      sha256 "e3271f5ac69f0a8f383f703a9b290a46ee28ef3660019b52d9bd1f81ac2458e7"
     end
     on_arm do
-      url "https://github.com/gematik/homebrew-tap/releases/download/ehca-v0.4.1/ehca-0.4.1-x86_64-unknown-linux-gnu"
-      sha256 "2561633314b299c3a5b1641747af8ab6a5bd161c9cb648b9ad9de2ce5ed03508"
+      url "https://github.com/gematik/homebrew-tap/releases/download/ehca-v0.5.0/ehca-0.5.0-x86_64-unknown-linux-gnu"
+      sha256 "e3271f5ac69f0a8f383f703a9b290a46ee28ef3660019b52d9bd1f81ac2458e7"
     end
   end
 
