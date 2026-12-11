@@ -1,8 +1,8 @@
 class Zeta < Formula
   desc "Command-line client for TI 2.0 Zero Trust services (ZETA Guard, PoPP, VSDM)"
   homepage "https://github.com/gematik/zeta-cli"
-  url "https://github.com/gematik/zeta-cli/releases/download/v0.16.0/zeta-0.16.0.tar.gz"
-  sha256 "cb44e6a65241fc0cd7faf8773ed74f67fc13430cc69d62ae81bbcb72e613527c"
+  url "https://github.com/gematik/zeta-cli/releases/download/v0.16.1/zeta-0.16.1.tar.gz"
+  sha256 "922ab91dc01bc7c9714b4b360e3c55f23a9dcc41d5b63a5039e455c587d4b812"
   license "Apache-2.0"
 
   depends_on "openjdk@21"
